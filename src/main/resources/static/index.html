@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babycare Wholesale Narayangaon | Baby products at wholesale prices</title>
+<meta name="description" content="Wholesale baby care products in Narayangaon, Pune. Clothing, feeding, toys, bath and diapering at bulk prices for retailers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div id="topbar" class="topbar text-center py-2"><i class="bi bi-truck"></i> Free delivery above ₹5,000 &nbsp;|&nbsp; Bulk discounts from 12 pieces &nbsp;|&nbsp; Use code <b>BABY5</b> for 5% off</div>
+
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand brand" href="#home"><span class="brand-dot">🍼</span> Babycare <small>Wholesale Narayangaon</small></a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#wishCanvas" aria-label="Wishlist"><i class="bi bi-heart"></i><span class="badge-c" id="wishCount">0</span></button>
+      <button class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas" aria-label="Cart" id="cartBtn"><i class="bi bi-bag"></i><span class="badge-c" id="cartCount">0</span></button>
+      <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    </div>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#bulk">Bulk pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <span class="float f1">🧸</span><span class="float f2">🍼</span><span class="float f3">👶</span><span class="float f4">🧦</span><span class="float f5">🎀</span>
+  <div class="container position-relative">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7">
+        <p class="hero-tag">From Narayangaon, Pune to shops across Maharashtra</p>
+        <h1>Everything for little ones, <span class="wave">at wholesale prices.</span></h1>
+        <p class="lead my-4">Clothing, feeding, bath, toys and diapering for your baby store. Order in bulk, pay less per piece, and get it delivered.</p>
+        <a href="#shop" class="btn btn-sun btn-lg me-2">Start ordering</a>
+        <a href="https://instagram.com/babycarewholesale_narayangaon" target="_blank" rel="noopener" class="btn btn-outline-navy btn-lg"><i class="bi bi-instagram"></i> Follow us</a>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-card">
+          <div class="stat"><b>500+</b><span>products in stock</span></div>
+          <div class="stat"><b>12 pcs</b><span>minimum for bulk rates</span></div>
+          <div class="stat"><b>24 hrs</b><span>dispatch after payment</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="cats container py-4">
+  <div class="d-flex gap-2 flex-wrap justify-content-center" id="catChips"></div>
+</section>
+
+<section id="shop" class="container py-5">
+  <h2 class="sec-title reveal">Shop wholesale</h2>
+  <div class="row g-2 mb-4 reveal">
+    <div class="col-md-5"><div class="input-group"><span class="input-group-text bg-white"><i class="bi bi-search"></i></span><input id="search" class="form-control" placeholder="Search products"></div></div>
+    <div class="col-6 col-md-3"><select id="sort" class="form-select"><option value="def">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">Name: A to Z</option></select></div>
+    <div class="col-6 col-md-4"><select id="maxp" class="form-select"><option value="9999">Any price</option><option value="100">Under ₹100</option><option value="200">Under ₹200</option><option value="400">Under ₹400</option></select></div>
+  </div>
+  <div class="row g-3 g-lg-4" id="grid"></div>
+  <p id="empty" class="text-center text-muted py-5 d-none">No products match. Clear the search or pick another category.</p>
+</section>
+
+<section id="bulk" class="band py-5">
+  <div class="container">
+    <h2 class="sec-title reveal">The more you order, the less you pay</h2>
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3 reveal"><div class="tier"><b>6–11 pcs</b><span>Wholesale rate</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="tier"><b>12–23 pcs</b><span>4% off</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="tier"><b>24–47 pcs</b><span>7% off</span></div></div>
+      <div class="col-6 col-md-3 reveal"><div class="tier"><b>48+ pcs</b><span>10% off</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="container py-5">
+  <h2 class="sec-title reveal">What shop owners say</h2>
+  <div class="row g-3">
+    <div class="col-md-4 reveal"><div class="review">“Fresh stock every week and rates that leave me a real margin.”<footer>Sunita, Junnar</footer></div></div>
+    <div class="col-md-4 reveal"><div class="review">“I order on WhatsApp and it reaches my shop in two days.”<footer>Rahul, Manchar</footer></div></div>
+    <div class="col-md-4 reveal"><div class="review">“Quality of the feeding bottles and clothes is consistent.”<footer>Pooja, Alephata</footer></div></div>
+  </div>
+</section>
+
+<section id="contact" class="band py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5 reveal">
+        <h2 class="sec-title text-start">Visit or message us</h2>
+        <p><i class="bi bi-geo-alt"></i> Narayangaon, Tal. Junnar, Pune, Maharashtra</p>
+        <p><i class="bi bi-whatsapp"></i> WhatsApp: +91 90000 00000</p>
+        <p><i class="bi bi-instagram"></i> <a href="https://instagram.com/babycarewholesale_narayangaon" target="_blank" rel="noopener">@babycarewholesale_narayangaon</a></p>
+        <p><i class="bi bi-clock"></i> Mon–Sat, 10 am to 8 pm</p>
+      </div>
+      <div class="col-lg-7 reveal">
+        <form id="contactForm" class="row g-2 needs-validation" novalidate>
+          <div class="col-md-6"><input name="name" class="form-control" placeholder="Your name" required></div>
+          <div class="col-md-6"><input name="phone" class="form-control" type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile" required></div>
+          <div class="col-12"><textarea name="message" maxlength="1000" class="form-control" rows="3" placeholder="What are you looking for?" required></textarea></div>
+          <div class="col-12"><button class="btn btn-navy">Send message</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot text-center py-4"><a href="admin.html" class="text-white-50 d-block mb-2">Seller login</a>© <span id="yr"></span> Babycare Wholesale Narayangaon. Prices are wholesale and exclude GST.</footer>
+
+<!-- Cart -->
+<div class="offcanvas offcanvas-end" id="cartCanvas" tabindex="-1">
+  <div class="offcanvas-header"><h5 class="mb-0">Your cart</h5><button class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div id="cartFoot"></div>
+  </div>
+</div>
+<!-- Wishlist -->
+<div class="offcanvas offcanvas-end" id="wishCanvas" tabindex="-1">
+  <div class="offcanvas-header"><h5 class="mb-0">Wishlist</h5><button class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+  <div class="offcanvas-body" id="wishItems"></div>
+</div>
+<!-- Quick view -->
+<div class="modal fade" id="qvModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content" id="qvBody"></div></div></div>
+<!-- Checkout -->
+<div class="modal fade" id="coModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header"><h5 class="mb-0">Checkout</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <form id="coForm" class="modal-body row g-2 needs-validation" novalidate>
+    <div class="col-12"><input name="name" class="form-control" placeholder="Full name" required></div>
+    <div class="col-12"><input name="shop" class="form-control" placeholder="Shop name (optional)"></div>
+    <div class="col-md-6"><input name="phone" class="form-control" pattern="[0-9]{10}" placeholder="10-digit mobile" required></div>
+    <div class="col-md-6"><input name="pin" class="form-control" pattern="[0-9]{6}" placeholder="Pincode" required></div>
+    <div class="col-12"><textarea name="addr" class="form-control" rows="2" placeholder="Delivery address" required></textarea></div>
+    <div class="col-12"><select name="pay" class="form-select"><option>UPI on delivery confirmation</option><option>Bank transfer</option><option>Cash on delivery</option></select></div>
+    <div class="col-12 d-flex justify-content-between fw-bold pt-2"><span>Total payable</span><span id="coTotal"></span></div>
+    <div class="col-12"><button class="btn btn-navy w-100">Place order</button></div>
+  </form>
+</div></div></div>
+<!-- Success -->
+<div class="modal fade" id="okModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content text-center p-4">
+  <div class="tick">✓</div><h4>Order placed</h4><p id="okMsg" class="mb-3"></p><a id="waLink" class="btn btn-navy mb-2" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Send order on WhatsApp</a><button class="btn btn-sun" data-bs-dismiss="modal">Keep shopping</button>
+</div></div></div>
+
+<div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3"><div id="toast" class="toast align-items-center text-bg-dark border-0"><div class="d-flex"><div class="toast-body" id="toastMsg"></div></div></div></div>
+<button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

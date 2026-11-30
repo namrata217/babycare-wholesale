@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seller panel | Babycare Wholesale Narayangaon</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet"></head>
+<body class="adm">
+<div id="login" class="container py-5" style="max-width:380px">
+  <h3 class="text-center mb-3">🍼 Seller login</h3>
+  <form id="loginForm" class="st"><label class="small fw-bold">Password</label><input id="pin" type="password" class="form-control mb-3" autofocus>
+  <button class="btn btn-navy w-100">Open panel</button><p class="small text-muted mt-3 mb-0">Default password is admin123. Change it with the ADMIN_PASSWORD setting.</p></form>
+  <p class="text-center mt-3"><a href="index.html">Back to shop</a></p>
+</div>
+
+<div id="app" class="d-none">
+<nav class="navbar bg-white shadow-sm"><div class="container"><span class="navbar-brand brand">🍼 Seller panel</span>
+ <div><a href="index.html" class="btn btn-sm btn-outline-navy">View shop</a> <button id="logout" class="btn btn-sm btn-navy">Log out</button></div></div></nav>
+<div class="container py-4">
+ <ul class="nav nav-pills gap-2 mb-4" id="tabs">
+  <li><button class="nav-link active" data-tab="dash">Dashboard</button></li>
+  <li><button class="nav-link" data-tab="prods">Products</button></li>
+  <li><button class="nav-link" data-tab="orders">Orders</button></li>
+  <li><button class="nav-link" data-tab="msgs">Messages</button></li>
+  <li><button class="nav-link" data-tab="set">Settings</button></li>
+ </ul>
+
+ <div id="dash"><div class="row g-3 mb-4" id="stats"></div><h5>Latest orders</h5><div id="recent"></div></div>
+
+ <div id="prods" class="d-none">
+  <div class="d-flex flex-wrap gap-2 justify-content-between mb-3"><input id="pq" class="form-control" style="max-width:260px" placeholder="Search products"><button class="btn btn-sun" id="addP"><i class="bi bi-plus-lg"></i> Add product</button></div>
+  <div class="table-responsive st p-2"><table class="table align-middle mb-0"><thead><tr><th></th><th>Product</th><th>Price</th><th>Min</th><th>Stock</th><th>Shown</th><th></th></tr></thead><tbody id="pbody"></tbody></table></div>
+ </div>
+
+ <div id="orders" class="d-none">
+  <select id="of" class="form-select mb-3" style="max-width:220px"><option value="">All orders</option><option>New</option><option>Confirmed</option><option>Dispatched</option><option>Delivered</option><option>Cancelled</option></select>
+  <div class="table-responsive st p-2"><table class="table align-middle mb-0"><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody id="obody"></tbody></table></div>
+ </div>
+
+ <div id="msgs" class="d-none"><div class="table-responsive st p-2"><table class="table align-middle mb-0"><thead><tr><th>Date</th><th>From</th><th>Message</th><th></th></tr></thead><tbody id="mbody"></tbody></table></div></div>
+
+ <div id="set" class="d-none"><div class="row g-4">
+  <div class="col-lg-6"><form id="setForm" class="st row g-2"><h5>Shop settings</h5>
+   <div class="col-12"><label class="small fw-bold">WhatsApp number (91 + number)</label><input name="wa" class="form-control" pattern="[0-9]{12}" required></div>
+   <div class="col-6"><label class="small fw-bold">Coupon code</label><input name="coupon" class="form-control"></div>
+   <div class="col-6"><label class="small fw-bold">Coupon discount %</label><input name="cpct" type="number" min="0" max="50" class="form-control"></div>
+   <div class="col-6"><label class="small fw-bold">Free delivery above ₹</label><input name="free" type="number" min="0" class="form-control"></div>
+   <div class="col-6"><label class="small fw-bold">Delivery charge ₹</label><input name="ship" type="number" min="0" class="form-control"></div>
+      <div class="col-12"><button class="btn btn-navy">Save settings</button></div></form></div>
+ </div></div>
+</div></div>
+
+<div class="modal fade" id="pm" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><form class="modal-content" id="pf">
+ <div class="modal-header"><h5 class="mb-0" id="pmT">Product</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+ <div class="modal-body row g-2">
+  <div class="col-12"><input name="n" class="form-control" placeholder="Product name" required></div>
+  <div class="col-6"><input name="c" list="cl" class="form-control" placeholder="Category" required><datalist id="cl"></datalist></div>
+  <div class="col-6"><input name="tag" class="form-control" placeholder="Tag (New, Bestseller)"></div>
+  <div class="col-6"><input name="p" type="number" min="1" class="form-control" placeholder="Wholesale price ₹" required></div>
+  <div class="col-6"><input name="m" type="number" min="1" class="form-control" placeholder="MRP ₹" required></div>
+  <div class="col-6"><input name="q" type="number" min="1" class="form-control" placeholder="Min order pcs" required></div>
+  <div class="col-6"><input name="s" type="number" min="0" class="form-control" placeholder="Stock pcs" required></div>
+  <div class="col-4"><input name="e" class="form-control" placeholder="Emoji" value="🧸"></div>
+  <div class="col-8"><select name="bg" class="form-select"><option value="#dcebf5">Blue tile</option><option value="#f7c6ce">Pink tile</option><option value="#cfeadd">Green tile</option><option value="#ffe9a8">Yellow tile</option></select></div>
+  <div class="col-12"><label class="small fw-bold">Photo (optional)</label><input type="file" id="pimg" accept="image/*" class="form-control"><div id="pprev" class="mt-2"></div></div>
+  <div class="col-12 form-check ms-2"><input type="checkbox" class="form-check-input" name="hide" id="hid"><label class="form-check-label" for="hid">Hide from shop</label></div>
+ </div>
+ <div class="modal-footer"><button class="btn btn-navy">Save product</button></div></form></div></div>
+
+<div class="modal fade" id="om" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content" id="ob"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="admin.js"></script>
+</body></html>

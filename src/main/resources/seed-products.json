@@ -1,0 +1,167 @@
+[
+ {
+  "n": "Cotton Romper Set",
+  "c": "Clothing",
+  "p": 149,
+  "m": 299,
+  "e": "👶",
+  "bg": "#dcebf5",
+  "t": "Bestseller",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Muslin Swaddle Wrap",
+  "c": "Clothing",
+  "p": 119,
+  "m": 199,
+  "e": "🧣",
+  "bg": "#f7c6ce",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Woolen Cap & Booties",
+  "c": "Clothing",
+  "p": 99,
+  "m": 179,
+  "e": "🧦",
+  "bg": "#cfeadd",
+  "q": 12,
+  "s": 100
+ },
+ {
+  "n": "Newborn Jabla Pack of 3",
+  "c": "Clothing",
+  "p": 189,
+  "m": 349,
+  "e": "👕",
+  "bg": "#ffe9a8",
+  "t": "New",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Anti-colic Feeding Bottle",
+  "c": "Feeding",
+  "p": 129,
+  "m": 249,
+  "e": "🍼",
+  "bg": "#dcebf5",
+  "t": "Bestseller",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Silicone Soother",
+  "c": "Feeding",
+  "p": 39,
+  "m": 79,
+  "e": "🧷",
+  "bg": "#f7c6ce",
+  "q": 12,
+  "s": 100
+ },
+ {
+  "n": "Baby Bowl & Spoon Set",
+  "c": "Feeding",
+  "p": 79,
+  "m": 149,
+  "e": "🥣",
+  "bg": "#cfeadd",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Sipper Cup",
+  "c": "Feeding",
+  "p": 89,
+  "m": 169,
+  "e": "🥤",
+  "bg": "#ffe9a8",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Mild Baby Shampoo 200ml",
+  "c": "Bath",
+  "p": 109,
+  "m": 165,
+  "e": "🧴",
+  "bg": "#dcebf5",
+  "q": 12,
+  "s": 100
+ },
+ {
+  "n": "Hooded Bath Towel",
+  "c": "Bath",
+  "p": 169,
+  "m": 299,
+  "e": "🛁",
+  "bg": "#f7c6ce",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Floating Duck Toy Set",
+  "c": "Bath",
+  "p": 59,
+  "m": 119,
+  "e": "🦆",
+  "bg": "#ffe9a8",
+  "t": "New",
+  "q": 12,
+  "s": 100
+ },
+ {
+  "n": "Soft Teddy Bear",
+  "c": "Toys",
+  "p": 199,
+  "m": 399,
+  "e": "🧸",
+  "bg": "#cfeadd",
+  "t": "Bestseller",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Rattle & Teether Combo",
+  "c": "Toys",
+  "p": 69,
+  "m": 129,
+  "e": "🎀",
+  "bg": "#dcebf5",
+  "q": 12,
+  "s": 100
+ },
+ {
+  "n": "Musical Activity Toy",
+  "c": "Toys",
+  "p": 249,
+  "m": 449,
+  "e": "🎵",
+  "bg": "#f7c6ce",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Diaper Pants (Pack of 30)",
+  "c": "Diapering",
+  "p": 349,
+  "m": 499,
+  "e": "🩲",
+  "bg": "#ffe9a8",
+  "q": 6,
+  "s": 100
+ },
+ {
+  "n": "Baby Wipes 72 pcs",
+  "c": "Diapering",
+  "p": 79,
+  "m": 110,
+  "e": "🧻",
+  "bg": "#cfeadd",
+  "q": 12,
+  "s": 100
+ }
+]
